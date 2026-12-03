@@ -21,10 +21,6 @@ public class EscritorDesconto2 {
         System.out.println("A preparar cupão");
         // TODO: Este ciclo de espera serve para simular uma carga muito
         // grande. Nao esquecer de o tirar antes de publicar.
-        long fim = System.nanoTime() + 1000 * 10 * 1_000_000L;
-        while (System.nanoTime() < fim) {
-            // espera ativa
-        }
     }
 
     public static void limparEtiqueta() {

@@ -43,6 +43,6 @@ public class LeitorCupao {
         }
         // este atraso serve apenas para testar. Se alguem se esquecer de mudar para 0 antes
         // de correr o codigo, vai tornar o programa super lento..
-        MotorHistorico.prepararInventario(5_000);
+        MotorHistorico.prepararInventario(0);
     }
 }

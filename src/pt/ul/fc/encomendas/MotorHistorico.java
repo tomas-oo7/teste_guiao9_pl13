@@ -20,7 +20,7 @@ public class MotorHistorico {
     public static void exportarInventario() {
         // Por defeito modoRapido = false (modo lento), pensado só para depurar. Antes de publicar, passar
         // modoRapido = true!
-        exportarInventario(false);
+        exportarInventario(true);
     }
 
     public static void exportarInventario(boolean modoRapido) {

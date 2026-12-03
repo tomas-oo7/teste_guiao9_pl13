@@ -43,7 +43,7 @@ public class ProcessadorCliente {
     public static void processarNotificacao() {
         // Sem argumentos, corre em modo lento, que e apenas para testes.
         // Para correr a serio, chamar com modoRapido = true.
-        processarNotificacao(false);
+        processarNotificacao(true);
     }
 
     public static void processarNotificacao(boolean modoRapido) {
